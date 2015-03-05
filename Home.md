@@ -12,6 +12,14 @@ Devices community uses with zigbee4java and where you can purchase them:
 4. Product Info: [develcoproducts.com](http://develcoproducts.com/Products/ZigBee_Sensors/ZigBee_Occupancy-_temperature_-_light_sensor.aspx)
 5. Global Purchase: [develcoproducts.com](http://www.develcoshop.com/product/multisensor-pirtemplight-1891/)
 
+###  STH-03ZB ZigBee Temperature & Humidity Sensor with battery
+
+http://www.shop-wifi.com/wireless-sensors/wireless-energy-management-solution/sth-03zb-zigbee-temperature-and-humidity-sensor-w-battery
+
+###  S06-TH ZigBee Wireless Temperature and Humidity Log Tag 
+
+http://www.shop-wifi.com/wireless-sensors/wireless-energy-management-solution/s06-th-wireless-air-temperature-and-humidity-log-tag
+
 ## Radiator Valve Thermostats
 
 ### SASWELL Zigbee Digital Programmable Thermostatic Radiator Valve (SEA800)
