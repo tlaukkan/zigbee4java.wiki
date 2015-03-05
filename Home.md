@@ -40,3 +40,49 @@ http://www.shop-wifi.com/wireless-sensors/wireless-energy-management-solution/s0
 4. Product Info: [meethue.com](http://meethue.com/)
 5. Global Purchase: [apple.com](http://store.apple.com/us/product/HA779VC/A/philips-hue-connected-bulb-starter-pack?fnode=0001050701)
     
+### dresden elektronik FPS-PP lp
+
+1. Compatibility: Yes
+2. Security: Unknown
+3. Profile: Home Automation & Light Link
+4. Product Info: [dresden-elektronik.de](http://www.dresden-elektronik.de/funktechnik/solutions/wireless-light-control/wireless-ballasts/fls-pp-lp/)
+5. Global Purchase: [amazon.com](http://www.amazon.com/Wireless-electronic-ballast-interface-certified/dp/B00NMSQ4QQ)
+
+## Smart Bulbs
+
+### GE Link A19
+
+1. Compatibility: Yes
+2. Security: Unknown
+3. Profile: Home Automation & Light Link
+4. Product Info: [gelinkbulbs.com](http://gelinkbulbs.com)
+5. USA Purchase: [homedepot.com](http://www.homedepot.com/p/GE-Link-60W-Equivalent-Soft-White-2700K-A19-Connected-Home-LED-Light-Bulb-PSB19-SW27/205404345)
+
+### Cree Connected A19
+
+1. Compatibility: Yes
+2. Security: Unknown
+3. Profile: Home Automation & Light Link
+4. Product Info: [creebulb.com](http://creebulb.com/products/standard-a-type/connected-60-watt-replacement-soft-white-led-bulb)
+5. USA Purchase: [homedepot.com](http://www.homedepot.com/p/Cree-Connected-60W-Equivalent-Soft-White-2700K-A19-Dimmable-LED-Light-Bulb-BA19-08027OMF-12CE26-1U100/205757730)
+6. Comments: Supports dimming cluster but is recognized as OnOff Light (Device ID 0x0100)
+
+## Outlet Modules
+
+### Centralite 3-Series Lamp Module
+
+1. Compatibility: Yes
+2. Security: Unknown
+3. Profile: Home Automation
+4. Product Info: [centralite.com](http://www.centralite.com/index.php/products/3-series/3-series-lamp-module/)
+5. USA Purchase: [www.bestbuy.com](http://www.bestbuy.com/site/peq-3-series-lamp-module/8229199.p?id=1219317426217&skuId=8229199)
+6. Comments: Supports dimming.  Power measurement cluster not supported in zigbee4java.
+
+### Centralite 3-Series Appliance Module
+
+1. Compatibility: Yes
+2. Security: Unknown
+3. Profile: Home Automation
+4. Product Info: [centralite.com](http://www.centralite.com/index.php/products/3-series/3-series-appliance-module/)
+5. USA Purchase: [www.bestbuy.com](http://www.bestbuy.com/site/peq-3-series-appliance-module/8229318.p?id=1219317425141&skuId=8229318)
+6. Comments: On/Off relay.  Power measurement cluster not supported in zigbee4java.
