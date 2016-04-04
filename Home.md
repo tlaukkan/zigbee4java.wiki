@@ -86,3 +86,14 @@ http://www.shop-wifi.com/wireless-sensors/wireless-energy-management-solution/s0
 4. Product Info: [centralite.com](http://www.centralite.com/index.php/products/3-series/3-series-appliance-module/)
 5. USA Purchase: [www.bestbuy.com](http://www.bestbuy.com/site/peq-3-series-appliance-module/8229318.p?id=1219317425141&skuId=8229318)
 6. Comments: On/Off relay.  Power measurement cluster not supported in zigbee4java.
+
+## IAS Devices
+
+### NYCE ceiling sensor NCZ-3043-HA
+
+1. Compatibility: Yes
+2. Security: Yes
+3. Profile: Home Automation
+4. Product Info: [nycesensors.com](http://nycesensors.com/products/ncz3043/)
+5. EY Purchase: [en.cozify.fi](http://en.cozify.fi/pages/shop)
+6. Comments: Temperatur, humidity, occupancy and IAS Zone. Requires IAS enrollment which is initiated by setting CIE address via IAS Zone cluster.
