@@ -54,6 +54,27 @@ Home Automation ZigBee cluster library protocol description is used to code gene
 |---------------------------+---------------------------|
 |Group ID                   |Unsigned 16-bit integer    |
 
+**** Get Group Membership Command [0x02]
+|Field Name                 |Data Type                  |
+|---------------------------+---------------------------|
+|Group count                |Unsigned 8-bit integer     |
+|Group list                 |N X Unsigned 16-bit integer|
+
+**** Remove Group Command [0x03]
+|Field Name                 |Data Type                  |
+|---------------------------+---------------------------|
+|Group ID                   |Unsigned 16-bit integer    |
+
+**** Remove All Groups Command [0x04]
+|Field Name                 |Data Type                  |
+|---------------------------+---------------------------|
+
+**** Add Group If Identifying Command [0x05]
+|Field Name                 |Data Type                  |
+|---------------------------+---------------------------|
+|Group ID                   |Unsigned 16-bit integer    |
+|Group Name                 |Character string           |
+
 *** Generated
 ** Scenes [0x0005]
 *** Received
