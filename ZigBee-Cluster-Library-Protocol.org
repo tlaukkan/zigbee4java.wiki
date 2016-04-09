@@ -3,21 +3,32 @@
 Home Automation ZigBee cluster library protocol description is used to code generate command serialization classes.
 
 * General
-
 ** Basic [0x0000]
-
 *** Received
-
 **** Reset to Factory Defaults [0x00]
-
 |Field Name                 |Data Type                  |
 |---------------------------+---------------------------|
-
 *** Generated
-
 ** Power configuration [0x0001]
+*** Received
+*** Generated
 ** Device Temperature Configuration [0x0002]
+*** Received
+*** Generated
 ** Identify [0x0003]
+*** Received
+**** Identify [0x00]
+|Field Name                 |Data Type                  |
+|---------------------------+---------------------------|
+|Identify Time              |Unsigned 16-bit integer    |
+**** Identify Query [0x01]
+|Field Name                 |Data Type                  |
+|---------------------------+---------------------------|
+*** Generated
+**** Identify Query Response [0x00]
+|Field Name                 |Data Type                  |
+|---------------------------+---------------------------|
+|Identify Time              |Unsigned 16-bit integer    |
 ** Groups [0x0004]
 ** Scenes [0x0005]
 ** On/off [0x0006]
