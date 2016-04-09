@@ -2,6 +2,32 @@
 
 Home Automation ZigBee cluster library protocol description is used to code generate command serialization classes.
 
+* General
+
+** Basic (0x0000)
+** Power configuration (0x0001)
+** Device Temperature Configuration (0x0002)
+** Identify (0x0003)
+** Groups (0x0004)
+** Scenes (0x0005)
+** On/off (0x0006)
+** On/off Switch Configuration (0x0007 On/off Switch)
+** Level Control (0x0008)
+** Alarms (0x0009)
+** Time (0x000a)
+** RSSI Location (0x000b)
+** Analog Input (Basic) (0x000c)
+** Analog Output (Basic) (0x000d)
+** Analog Value (Basic) (0x000e)
+** Binary Input (Basic) (0x000f)
+** Binary Output (Basic) (0x0010)
+** Binary Value (Basic) (0x0011)
+** Multistate Input (Basic) (0x0012)
+** Multistate Output (Basic) (0x0013)
+** Multistate Value (Basic) (0x0014)
+** Commissioning (0x0015)
+**  ()
+
 ** IAS Zone (0x0500)
 
 *** Received Commands
