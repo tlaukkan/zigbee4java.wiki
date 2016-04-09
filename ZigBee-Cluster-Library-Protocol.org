@@ -1,6 +1,6 @@
 * Home Automation [0x0104]
 
-Home Automation ZigBee cluster library protocol description is used to code generate command serialization classes.
+Home Automation ZigBee cluster library protocol description is used to code generate cluster specific command serialization classes.
 
 * General
 
