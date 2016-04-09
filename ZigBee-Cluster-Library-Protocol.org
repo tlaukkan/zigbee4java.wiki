@@ -105,6 +105,50 @@ Home Automation ZigBee cluster library protocol description is used to code gene
 
 ** Scenes [0x0005]
 *** Received
+
+**** Add Scene Command [0x00]
+|Field Name                 |Data Type                  |
+|---------------------------+---------------------------|
+|Group ID                   |Unsigned 16-bit integer    |
+|Scene ID                   |Unsigned 8-bit integer     |
+|Transition time            |Unsigned 16-bit integer    |
+|Scene Name                 |Character string           |
+|Extension field sets       |N X Extension              |
+
+**** View Scene Command [0x01]
+|Field Name                 |Data Type                  |
+|---------------------------+---------------------------|
+|Group ID                   |Unsigned 16-bit integer    |
+|Scene ID                   |Unsigned 8-bit integer     |
+
+**** Remove Scene Command [0x02]
+|Field Name                 |Data Type                  |
+|---------------------------+---------------------------|
+|Group ID                   |Unsigned 16-bit integer    |
+|Scene ID                   |Unsigned 8-bit integer     |
+
+**** Remove All Scenes Command [0x03]
+|Field Name                 |Data Type                  |
+|---------------------------+---------------------------|
+|Group ID                   |Unsigned 16-bit integer    |
+
+**** Store Scene Command [0x04]
+|Field Name                 |Data Type                  |
+|---------------------------+---------------------------|
+|Group ID                   |Unsigned 16-bit integer    |
+|Scene ID                   |Unsigned 8-bit integer     |
+
+**** Recall Scene Command [0x05]
+|Field Name                 |Data Type                  |
+|---------------------------+---------------------------|
+|Group ID                   |Unsigned 16-bit integer    |
+|Scene ID                   |Unsigned 8-bit integer     |
+
+**** Get Scene Membership Command [0x06]
+|Field Name                 |Data Type                  |
+|---------------------------+---------------------------|
+|Group ID                   |Unsigned 16-bit integer    |
+
 *** Generated
 ** On/off [0x0006]
 *** Received
