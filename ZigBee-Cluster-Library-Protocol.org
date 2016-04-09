@@ -376,6 +376,49 @@ Home Automation ZigBee cluster library protocol description is used to code gene
 |Coordinate 3               |Signed 16-bit integer      |
 
 *** Generated
+
+**** Device Configuration Response Command [0x00]
+|Field Name                 |Data Type                  |
+|---------------------------+---------------------------|
+|Status                     |8-bit enumeration          |
+|Power                      |Signed 16-bit integer      |
+|Path Loss Exponent         |Unsigned 16-bit integer    |
+|Calculation Period         |Unsigned 16-bit integer    |
+|Number RSSI Measurements   |Unsigned 8-bit integer     |
+|Reporting Period           |Unsigned 16-bit integer    |
+
+**** Location Data Response Command [0x01]
+|Field Name                 |Data Type                  |
+|---------------------------+---------------------------|
+|Status                     |8-bit enumeration          |
+|Location Type              |Data                       |
+|Coordinate 1               |Signed 16-bit integer      |
+|Coordinate 2               |Signed 16-bit integer      |
+|Coordinate 3               |Signed 16-bit integer      |
+|Power                      |Signed 16-bit integer      |
+|Path Loss Exponent         |Unsigned 16-bit integer    |
+|Location Method            |8-bit enumeration          |
+|Quality Measure            |Unsigned 8-bit integer     |
+|Location Age               |Unsigned 16-bit integer    |
+
+**** Location Data Notification Command [0x02]
+|Field Name                 |Data Type                  |
+|---------------------------+---------------------------|
+|Location Type              |Data                       |
+|Coordinate 1               |Signed 16-bit integer      |
+|Coordinate 2               |Signed 16-bit integer      |
+|Coordinate 3               |Signed 16-bit integer      |
+|Power                      |Signed 16-bit integer      |
+|Path Loss Exponent         |Unsigned 16-bit integer    |
+|Location Method            |8-bit enumeration          |
+|Quality Measure            |Unsigned 8-bit integer     |
+|Location Age               |Unsigned 16-bit integer    |
+
+**** Compact Location Data Notification Command [0x03]
+|Field Name                 |Data Type                  |
+|---------------------------+---------------------------|
+
+
 ** Analog Input (Basic) [0x000c]
 *** Received
 *** Generated
