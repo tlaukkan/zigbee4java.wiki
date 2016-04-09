@@ -215,8 +215,57 @@ Home Automation ZigBee cluster library protocol description is used to code gene
 *** Generated
 
 ** On/off Switch Configuration [0x0007]
+
+**** Move to Level Command [0x00]
+|Field Name                 |Data Type                  |
+|---------------------------+---------------------------|
+|Level                      |Unsigned 8-bit integer     |
+|Transition time            |Unsigned 16-bit integer    |
+
+**** Move Command [0x01]
+|Field Name                 |Data Type                  |
+|---------------------------+---------------------------|
+|Move mode                  |8-bit enumeration          |
+|Rate                       |Unsigned 8-bit integer     |
+
+**** Step Command [0x02]
+|Field Name                 |Data Type                  |
+|---------------------------+---------------------------|
+|Step mode                  |8-bit enumeration          |
+|Step size                  |Unsigned 8-bit integer     |
+|Transition time            |Unsigned 16-bit integer    |
+
+**** Stop Command [0x03]
+|Field Name                 |Data Type                  |
+|---------------------------+---------------------------|
+
+**** Move to Level (with On/Off) Command [0x04]
+|Field Name                 |Data Type                  |
+|---------------------------+---------------------------|
+|Level                      |Unsigned 8-bit integer     |
+|Transition time            |Unsigned 16-bit integer    |
+
+**** Move (with On/Off) Command [0x05]
+|Field Name                 |Data Type                  |
+|---------------------------+---------------------------|
+|Move mode                  |8-bit enumeration          |
+|Rate                       |Unsigned 8-bit integer     |
+
+**** Step (with On/Off) Command [0x06]
+|Field Name                 |Data Type                  |
+|---------------------------+---------------------------|
+|Step mode                  |8-bit enumeration          |
+|Step size                  |Unsigned 8-bit integer     |
+|Transition time            |Unsigned 16-bit integer    |
+
+**** Stop Command [0x07]
+|Field Name                 |Data Type                  |
+|---------------------------+---------------------------|
+
 *** Received
+
 *** Generated
+
 ** Level Control [0x0008]
 *** Received
 *** Generated
