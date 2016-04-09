@@ -466,8 +466,36 @@ Home Automation ZigBee cluster library protocol description is used to code gene
 ** Multistate Value (Basic) [0x0014]
 *** Received
 *** Generated
+
 ** Commissioning [0x0015]
+
 *** Received
+
+**** Restart Device Command [0x00]
+|Field Name                 |Data Type                  |
+|---------------------------+---------------------------|
+|Option                     |8-bit bitmap               |
+|Delay                      |Unsigned 8-bit integer     |
+|Jitter                     |Unsigned 8-bit integer     |
+
+**** Save Startup Parameters Command [0x01]
+|Field Name                 |Data Type                  |
+|---------------------------+---------------------------|
+|Option                     |8-bit bitmap               |
+|Index                      |Unsigned 8-bit integer     |
+
+**** Restore Startup Parameters Command [0x02]
+|Field Name                 |Data Type                  |
+|---------------------------+---------------------------|
+|Option                     |8-bit bitmap               |
+|Index                      |Unsigned 8-bit integer     |
+
+**** Reset Startup Parameters Command [0x03]
+|Field Name                 |Data Type                  |
+|---------------------------+---------------------------|
+|Option                     |8-bit bitmap               |
+|Index                      |Unsigned 8-bit integer     |
+
 *** Generated
 
 * Closures
