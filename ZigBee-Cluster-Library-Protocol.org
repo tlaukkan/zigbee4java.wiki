@@ -5,6 +5,16 @@ Home Automation ZigBee cluster library protocol description is used to code gene
 * General
 
 ** Basic [0x0000]
+
+*** Received
+
+**** Reset to Factory Defaults [0x00]
+
+|Field Name                 |Data Type                  |
+|---------------------------+---------------------------|
+
+*** Generated
+
 ** Power configuration [0x0001]
 ** Device Temperature Configuration [0x0002]
 ** Identify [0x0003]
@@ -108,4 +118,3 @@ Home Automation ZigBee cluster library protocol description is used to code gene
 ** Multistate Output (BACnet Extended) [0x0611]
 ** Multistate Value (BACnet Regular) [0x0612]
 ** Multistate Value (BACnet Extended) [0x0613]
-
