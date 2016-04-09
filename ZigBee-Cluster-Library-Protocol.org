@@ -311,10 +311,70 @@ Home Automation ZigBee cluster library protocol description is used to code gene
 |Timestamp                  |Unsigned 32-bit integer    |
 
 ** Time [0x000a]
+
 *** Received
+
 *** Generated
+
 ** RSSI Location [0x000b]
+
 *** Received
+
+**** Set Absolute Location Command [0x00]
+|Field Name                 |Data Type                  |
+|---------------------------+---------------------------|
+|Coordinate 1               |Signed 16-bit integer      |
+|Coordinate 2               |Signed 16-bit integer      |
+|Coordinate 3               |Signed 16-bit integer      |
+|Power                      |Signed 16-bit integer      |
+|Path Loss Exponent         |Unsigned 16-bit integer    |
+
+**** Set Device Configuration Command [0x01]
+|Field Name                 |Data Type                  |
+|---------------------------+---------------------------|
+|Power                      |Signed 16-bit integer      |
+|Path Loss Exponent         |Unsigned 16-bit integer    |
+|Calculation Period         |Unsigned 16-bit integer    |
+|Number RSSI Measurements   |Unsigned 8-bit integer     |
+|Reporting Period           |Unsigned 16-bit integer    |
+
+**** Get Device Configuration Command [0x02]
+|Field Name                 |Data Type                  |
+|---------------------------+---------------------------|
+|Target Address             |IEEE Address               |
+
+**** Get Location Data Command [0x03]
+|Field Name                 |Data Type                  |
+|---------------------------+---------------------------|
+|Bitmap                     |8-bit bitmap               |
+|Number Responses           |Unsigned 8-bit integer     |
+|Target Address             |IEEE address               |
+
+**** RSSI Response Command [0x04]
+|Field Name                 |Data Type                  |
+|---------------------------+---------------------------|
+|Replying Device            |IEEE address               |
+|Coordinate 1               |Signed 16-bit integer      |
+|Coordinate 2               |Signed 16-bit integer      |
+|Coordinate 3               |Signed 16-bit integer      |
+|RSSI                       |Signed 8-bit integer       |
+|Number RSSI Measurements   |Unsigned 8-bit Integer     |
+
+**** Send Pings Command [0x05]
+|Field Name                 |Data Type                  |
+|---------------------------+---------------------------|
+|Target Address             |IEEE address               |
+|Number RSSI Measurements   |Unsigned 8-bit Integer     |
+|Calculation Period         |Unsigned 16-bit integer    |
+
+**** Anchor Node Announce Command [0x06]
+|Field Name                 |Data Type                  |
+|---------------------------+---------------------------|
+|Anchor Node Address        |IEEE address               |
+|Coordinate 1               |Signed 16-bit integer      |
+|Coordinate 2               |Signed 16-bit integer      |
+|Coordinate 3               |Signed 16-bit integer      |
+
 *** Generated
 ** Analog Input (Basic) [0x000c]
 *** Received
