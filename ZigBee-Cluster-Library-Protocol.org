@@ -391,7 +391,7 @@ Home Automation ZigBee cluster library protocol description is used to code gene
 |Field Name                 |Data Type                  |
 |---------------------------+---------------------------|
 |Status                     |8-bit enumeration          |
-|Location Type              |Data                       |
+|Location Type              |8-bit Data                 |
 |Coordinate 1               |Signed 16-bit integer      |
 |Coordinate 2               |Signed 16-bit integer      |
 |Coordinate 3               |Signed 16-bit integer      |
@@ -404,7 +404,7 @@ Home Automation ZigBee cluster library protocol description is used to code gene
 **** Location Data Notification Command [0x02]
 |Field Name                 |Data Type                  |
 |---------------------------+---------------------------|
-|Location Type              |Data                       |
+|Location Type              |8-bit Data                 |
 |Coordinate 1               |Signed 16-bit integer      |
 |Coordinate 2               |Signed 16-bit integer      |
 |Coordinate 3               |Signed 16-bit integer      |
@@ -418,6 +418,26 @@ Home Automation ZigBee cluster library protocol description is used to code gene
 |Field Name                 |Data Type                  |
 |---------------------------+---------------------------|
 
+**** RSSI Ping Command [0x04]
+|Field Name                 |Data Type                  |
+|---------------------------+---------------------------|
+|Location Type              |8-bit Data                 |
+
+**** RSSI Request Command [0x05]
+|Field Name                 |Data Type                  |
+|---------------------------+---------------------------|
+
+**** Report RSSI Measurements Command [0x06]
+|Field Name                 |Data Type                  |
+|---------------------------+---------------------------|
+|Reporting Address          |IEEE address               |
+|Number of Neighbors        |Unsigned 8-bit integer     |
+|Neighbors Information      |N X Neighbors Information  |
+
+**** Request Own Location Command [0x07]
+|Field Name                 |Data Type                  |
+|---------------------------+---------------------------|
+|Requesting Address         |IEEE address               |
 
 ** Analog Input (Basic) [0x000c]
 *** Received
