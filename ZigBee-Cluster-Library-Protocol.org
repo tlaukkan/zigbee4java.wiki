@@ -55,9 +55,7 @@ Home Automation ZigBee cluster library protocol description is used to code gene
 ** Relative humidity measurement [0x0405]
 ** Occupancy sensing [0x0406]
 
-
-**  []
-
+* Security and Safety
 ** IAS Zone [0x500]
 
 *** Received Commands
@@ -84,3 +82,30 @@ Home Automation ZigBee cluster library protocol description is used to code gene
 |---------------------------+---------------------------|
 |Zone Type                  |16-bit enumeration         |
 |Manufacturer Code          |Unsigned 16-bit integer    |
+
+** IAS ACE [0x0501]
+** IAS WD [0x0502]
+
+* Protocol Interfaces
+
+** Generic Tunnel [0x0600]
+** BACnet Protocol Tunnel [0x0601]
+** Analog Input (BACnet Regular) [0x0602]
+** Analog Input (BACnet Extended) [0x0603]
+** Analog Output (BACnet Regular) [0x0604]
+** Analog Output (BACnet Extended) [0x0605]
+** Analog Value (BACnet Regular) [0x0606]
+** Analog Value (BACnet Extended) [0x0607]
+** Binary Input (BACnet Regular) [0x0608]
+** Binary Input (BACnet Extended) [0x0609]
+** Binary Output (BACnet Regular) [0x060a]
+** Binary Output (BACnet Extended) [0x060b]
+** Binary Value (BACnet Regular) [0x060c]
+** Binary Value (BACnet Extended) [0x060d]
+** Multistate Input (BACnet Regular) [0x060e]
+** Multistate Input (BACnet Extended) [0x060f]
+** Multistate Output (BACnet Regular) [0x0610]
+** Multistate Output (BACnet Extended) [0x0611]
+** Multistate Value (BACnet Regular) [0x0612]
+** Multistate Value (BACnet Extended) [0x0613]
+
