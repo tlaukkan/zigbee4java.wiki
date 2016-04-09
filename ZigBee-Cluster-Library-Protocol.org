@@ -32,7 +32,17 @@ Home Automation ZigBee cluster library protocol description is used to code gene
 ** Shade Configuration [0x0100]
 ** Door Lock [0x0101]
 
-** IAS Zone [0x0500]
+* HVAC
+
+** Pump Configuration and Control [0x0200]
+** Thermostat [0x0201]
+** Fan Control [0x0202]
+** Dehumidification Control [0x0203]
+** Thermostat User Interface Configuration [0x0204]
+
+**  []
+
+** IAS Zone [0x500]
 
 *** Received Commands
 
