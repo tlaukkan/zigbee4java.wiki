@@ -273,8 +273,43 @@ Home Automation ZigBee cluster library protocol description is used to code gene
 *** Generated
 
 ** Alarms [0x0009]
+
 *** Received
+
+**** Reset Alarm Command [0x00]
+|Field Name                 |Data Type                  |
+|---------------------------+---------------------------|
+|Alarm code                 |8-bit enumeration          |
+|Cluster identifier         |Cluster ID                 |
+
+**** Reset All Alarms Command [0x01]
+|Field Name                 |Data Type                  |
+|---------------------------+---------------------------|
+
+**** Get Alarm Command [0x02]
+|Field Name                 |Data Type                  |
+|---------------------------+---------------------------|
+
+**** Reset Alarm Log Command [0x03]
+|Field Name                 |Data Type                  |
+|---------------------------+---------------------------|
+
 *** Generated
+
+**** Alarm Command [0x00]
+|Field Name                 |Data Type                  |
+|---------------------------+---------------------------|
+|Alarm code                 |8-bit enumeration          |
+|Cluster identifier         |Cluster ID                 |
+
+**** Get Alarm Response Command [0x01]
+|Field Name                 |Data Type                  |
+|---------------------------+---------------------------|
+|Status                     |8-bit enumeration          |
+|Alarm code                 |8-bit enumeration          |
+|Cluster identifier         |Cluster ID                 |
+|Timestamp                  |Unsigned 32-bit integer    |
+
 ** Time [0x000a]
 *** Received
 *** Generated
