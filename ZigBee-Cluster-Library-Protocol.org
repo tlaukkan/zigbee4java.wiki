@@ -40,6 +40,22 @@ Home Automation ZigBee cluster library protocol description is used to code gene
 ** Dehumidification Control [0x0203]
 ** Thermostat User Interface Configuration [0x0204]
 
+* Lighting
+
+** Color control [0x0300]
+** Ballast Configuration [0x0301]
+
+* Measurement and Sensing
+
+** Illuminance measurement [0x0400]
+** Illuminance level sensing [0x0401]
+** Temperature measurement [0x0402]
+** Pressure measurement [0x0403]
+** Flow measurement [0x0404]
+** Relative humidity measurement [0x0405]
+** Occupancy sensing [0x0406]
+
+
 **  []
 
 ** IAS Zone [0x500]
