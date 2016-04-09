@@ -30,102 +30,211 @@ Home Automation ZigBee cluster library protocol description is used to code gene
 |---------------------------+---------------------------|
 |Identify Time              |Unsigned 16-bit integer    |
 ** Groups [0x0004]
+*** Received
+*** Generated
 ** Scenes [0x0005]
+*** Received
+*** Generated
 ** On/off [0x0006]
+*** Received
+*** Generated
 ** On/off Switch Configuration [0x0007]
+*** Received
+*** Generated
 ** Level Control [0x0008]
+*** Received
+*** Generated
 ** Alarms [0x0009]
+*** Received
+*** Generated
 ** Time [0x000a]
+*** Received
+*** Generated
 ** RSSI Location [0x000b]
+*** Received
+*** Generated
 ** Analog Input (Basic) [0x000c]
+*** Received
+*** Generated
 ** Analog Output (Basic) [0x000d]
+*** Received
+*** Generated
 ** Analog Value (Basic) [0x000e]
+*** Received
+*** Generated
 ** Binary Input (Basic) [0x000f]
+*** Received
+*** Generated
 ** Binary Output (Basic) [0x0010]
+*** Received
+*** Generated
 ** Binary Value (Basic) [0x0011]
+*** Received
+*** Generated
 ** Multistate Input (Basic) [0x0012]
+*** Received
+*** Generated
 ** Multistate Output (Basic) [0x0013]
+*** Received
+*** Generated
 ** Multistate Value (Basic) [0x0014]
+*** Received
+*** Generated
 ** Commissioning [0x0015]
+*** Received
+*** Generated
 
 * Closures
-
 ** Shade Configuration [0x0100]
+*** Received
+*** Generated
 ** Door Lock [0x0101]
+*** Received
+*** Generated
 
 * HVAC
 
 ** Pump Configuration and Control [0x0200]
+*** Received
+*** Generated
 ** Thermostat [0x0201]
+*** Received
+*** Generated
 ** Fan Control [0x0202]
+*** Received
+*** Generated
 ** Dehumidification Control [0x0203]
+*** Received
+*** Generated
 ** Thermostat User Interface Configuration [0x0204]
+*** Received
+*** Generated
 
 * Lighting
 
 ** Color control [0x0300]
+*** Received
+*** Generated
 ** Ballast Configuration [0x0301]
+*** Received
+*** Generated
 
 * Measurement and Sensing
 
 ** Illuminance measurement [0x0400]
+*** Received
+*** Generated
 ** Illuminance level sensing [0x0401]
+*** Received
+*** Generated
 ** Temperature measurement [0x0402]
+*** Received
+*** Generated
 ** Pressure measurement [0x0403]
+*** Received
+*** Generated
 ** Flow measurement [0x0404]
+*** Received
+*** Generated
 ** Relative humidity measurement [0x0405]
+*** Received
+*** Generated
 ** Occupancy sensing [0x0406]
+*** Received
+*** Generated
 
 * Security and Safety
+
 ** IAS Zone [0x500]
 
-*** Received Commands
+*** Received
 
 **** Zone Enroll Response [0x00]
-
 |Field Name                 |Data Type                  |
 |---------------------------+---------------------------|
 |Enroll response code       |8-bit enumeration          |
 |Zone ID                    |Unsigned 8-bit integer     |
 
-*** Generated Commands
+*** Generated
 
 **** Zone Status Change Notification [0x00]
-
 |Field Name                 |Data Type                  |
 |---------------------------+---------------------------|
 |Zone Status                |16-bit enumeration         |
 |Extended Status            |8-bit enumeration          |
 
 **** Zone Enroll Request Command [0x01]
-
 |Field Name                 |Data Type                  |
 |---------------------------+---------------------------|
 |Zone Type                  |16-bit enumeration         |
 |Manufacturer Code          |Unsigned 16-bit integer    |
 
 ** IAS ACE [0x0501]
+*** Received
+*** Generated
 ** IAS WD [0x0502]
+*** Received
+*** Generated
 
 * Protocol Interfaces
 
 ** Generic Tunnel [0x0600]
+*** Received
+*** Generated
 ** BACnet Protocol Tunnel [0x0601]
+*** Received
+*** Generated
 ** Analog Input (BACnet Regular) [0x0602]
+*** Received
+*** Generated
 ** Analog Input (BACnet Extended) [0x0603]
+*** Received
+*** Generated
 ** Analog Output (BACnet Regular) [0x0604]
+*** Received
+*** Generated
 ** Analog Output (BACnet Extended) [0x0605]
+*** Received
+*** Generated
 ** Analog Value (BACnet Regular) [0x0606]
+*** Received
+*** Generated
 ** Analog Value (BACnet Extended) [0x0607]
+*** Received
+*** Generated
 ** Binary Input (BACnet Regular) [0x0608]
+*** Received
+*** Generated
 ** Binary Input (BACnet Extended) [0x0609]
+*** Received
+*** Generated
 ** Binary Output (BACnet Regular) [0x060a]
+*** Received
+*** Generated
 ** Binary Output (BACnet Extended) [0x060b]
+*** Received
+*** Generated
 ** Binary Value (BACnet Regular) [0x060c]
+*** Received
+*** Generated
 ** Binary Value (BACnet Extended) [0x060d]
+*** Received
+*** Generated
 ** Multistate Input (BACnet Regular) [0x060e]
+*** Received
+*** Generated
 ** Multistate Input (BACnet Extended) [0x060f]
+*** Received
+*** Generated
 ** Multistate Output (BACnet Regular) [0x0610]
+*** Received
+*** Generated
 ** Multistate Output (BACnet Extended) [0x0611]
+*** Received
+*** Generated
 ** Multistate Value (BACnet Regular) [0x0612]
+*** Received
+*** Generated
 ** Multistate Value (BACnet Extended) [0x0613]
+*** Received
+*** Generated
