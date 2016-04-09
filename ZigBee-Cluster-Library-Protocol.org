@@ -150,6 +150,53 @@ Home Automation ZigBee cluster library protocol description is used to code gene
 |Group ID                   |Unsigned 16-bit integer    |
 
 *** Generated
+
+**** Add Scene Response Command [0x00]
+|Field Name                 |Data Type                  |
+|---------------------------+---------------------------|
+|Status                     |8-bit enumeration          |
+|Group ID                   |Unsigned 16-bit integer    |
+|Scene ID                   |Unsigned 8-bit integer     |
+
+**** View Scene Response Command [0x01]
+|Field Name                 |Data Type                  |
+|---------------------------+---------------------------|
+|Status                     |8-bit enumeration          |
+|Group ID                   |Unsigned 16-bit integer    |
+|Scene ID                   |Unsigned 8-bit integer     |
+|Transition time            |Unsigned 16-bit integer    |
+|Scene Name                 |Character string           |
+|Extension field sets       |N X Extension              |
+
+**** Remove Scene Response Command [0x02]
+|Field Name                 |Data Type                  |
+|---------------------------+---------------------------|
+|Status                     |8-bit enumeration          |
+|Group ID                   |Unsigned 16-bit integer    |
+|Scene ID                   |Unsigned 8-bit integer     |
+
+**** Remove All Scenes Response Command [0x03]
+|Field Name                 |Data Type                  |
+|---------------------------+---------------------------|
+|Status                     |8-bit enumeration          |
+|Group ID                   |Unsigned 16-bit integer    |
+
+**** Store Scene Response Command [0x04]
+|Field Name                 |Data Type                  |
+|---------------------------+---------------------------|
+|Status                     |8-bit enumeration          |
+|Group ID                   |Unsigned 16-bit integer    |
+|Scene ID                   |Unsigned 8-bit integer     |
+
+**** Get Scene Membership Response Command [0x05]
+|Field Name                 |Data Type                  |
+|---------------------------+---------------------------|
+|Status                     |8-bit enumeration          |
+|Capacity                   |Unsigned 8-bit integer     |
+|Group ID                   |Unsigned 16-bit integer    |
+|Scene count                |Unsigned 8-bit integer     |
+|Scene list                 |N x Unsigned 8-bit integer |
+
 ** On/off [0x0006]
 *** Received
 *** Generated
