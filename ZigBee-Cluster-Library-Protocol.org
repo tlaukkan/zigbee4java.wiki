@@ -1,0 +1,27 @@
+* Home Automation 0x0104
+
+Home Automation ZigBee cluster library protocol description is used to code generate command serialization classes.
+
+** IAS Zone 0x0500
+
+*** Received Commands
+
+**** Zone Enroll Response 0x00
+|Field Name|Data Type|
+|---+---+-----|
+|Enroll response code|8-bit enumeration|
+|Zone ID|Unsigned 8-bit integer|
+
+*** Generated Commands
+
+**** Zone Status Change Notification 0x00
+|Field Name|Data Type|
+|---+---+-----|
+|Zone Status             |16-bit enumeration|
+|Extended Status         |8-bit enumeration|
+
+**** Zone Enroll Request Command 0x01
+|Field Name|Data Type|
+|---+---+-----|
+|Zone Type               |16-bit enumeration|
+|Manufacturer Code       |Unsigned 16-bit integer|
