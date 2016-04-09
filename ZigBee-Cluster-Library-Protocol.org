@@ -113,7 +113,7 @@ Home Automation ZigBee cluster library protocol description is used to code gene
 |Scene ID                   |Unsigned 8-bit integer     |
 |Transition time            |Unsigned 16-bit integer    |
 |Scene Name                 |Character string           |
-|Extension field sets       |N X Extension              |
+|Extension field sets       |N X Extension field set    |
 
 **** View Scene Command [0x01]
 |Field Name                 |Data Type                  |
@@ -166,7 +166,7 @@ Home Automation ZigBee cluster library protocol description is used to code gene
 |Scene ID                   |Unsigned 8-bit integer     |
 |Transition time            |Unsigned 16-bit integer    |
 |Scene Name                 |Character string           |
-|Extension field sets       |N X Extension              |
+|Extension field sets       |N X Extension field set    |
 
 **** Remove Scene Response Command [0x02]
 |Field Name                 |Data Type                  |
