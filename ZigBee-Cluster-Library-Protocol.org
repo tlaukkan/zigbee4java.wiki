@@ -498,6 +498,26 @@ Home Automation ZigBee cluster library protocol description is used to code gene
 
 *** Generated
 
+**** Restart Device Response Response [0x00]
+|Field Name                 |Data Type                  |
+|---------------------------+---------------------------|
+|Status                     |8-bit enumeration          |
+
+**** Save Startup Parameters Response [0x01]
+|Field Name                 |Data Type                  |
+|---------------------------+---------------------------|
+|Status                     |8-bit enumeration          |
+
+**** Restore Startup Parameters Response [0x02]
+|Field Name                 |Data Type                  |
+|---------------------------+---------------------------|
+|Status                     |8-bit enumeration          |
+
+**** Reset Startup Parameters Response [0x03]
+|Field Name                 |Data Type                  |
+|---------------------------+---------------------------|
+|Status                     |8-bit enumeration          |
+
 * Closures
 ** Shade Configuration [0x0100]
 *** Received
