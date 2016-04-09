@@ -520,11 +520,34 @@ Home Automation ZigBee cluster library protocol description is used to code gene
 
 * Closures
 ** Shade Configuration [0x0100]
+
 *** Received
+
 *** Generated
+
 ** Door Lock [0x0101]
+
 *** Received
+
+**** Reset Startup Parameters Response [0x00]
+|Field Name                 |Data Type                  |
+|---------------------------+---------------------------|
+
+**** Reset Startup Parameters Response [0x01]
+|Field Name                 |Data Type                  |
+|---------------------------+---------------------------|
+
 *** Generated
+
+**** Lock Door Response Command [0x00]
+|Field Name                 |Data Type                  |
+|---------------------------+---------------------------|
+|Status                     |8-bit enumeration          |
+
+**** Unlock Door Response Command [0x01]
+|Field Name                 |Data Type                  |
+|---------------------------+---------------------------|
+|Status                     |8-bit enumeration          |
 
 * HVAC
 
