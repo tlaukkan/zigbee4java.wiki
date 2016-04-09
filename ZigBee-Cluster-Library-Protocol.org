@@ -216,6 +216,14 @@ Home Automation ZigBee cluster library protocol description is used to code gene
 
 ** On/off Switch Configuration [0x0007]
 
+*** Received
+
+*** Generated
+
+** Level Control [0x0008]
+
+*** Received
+
 **** Move to Level Command [0x00]
 |Field Name                 |Data Type                  |
 |---------------------------+---------------------------|
@@ -262,13 +270,8 @@ Home Automation ZigBee cluster library protocol description is used to code gene
 |Field Name                 |Data Type                  |
 |---------------------------+---------------------------|
 
-*** Received
-
 *** Generated
 
-** Level Control [0x0008]
-*** Received
-*** Generated
 ** Alarms [0x0009]
 *** Received
 *** Generated
