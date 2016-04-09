@@ -199,7 +199,21 @@ Home Automation ZigBee cluster library protocol description is used to code gene
 
 ** On/off [0x0006]
 *** Received
+
+**** Off [0x00]
+|Field Name                 |Data Type                  |
+|---------------------------+---------------------------|
+
+**** On [0x01]
+|Field Name                 |Data Type                  |
+|---------------------------+---------------------------|
+
+**** Toggle [0x02]
+|Field Name                 |Data Type                  |
+|---------------------------+---------------------------|
+
 *** Generated
+
 ** On/off Switch Configuration [0x0007]
 *** Received
 *** Generated
