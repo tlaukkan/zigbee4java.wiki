@@ -644,20 +644,58 @@ No cluster specific commands.
 * HVAC
 
 ** Pump Configuration and Control [0x0200]
+
 *** Received
+
+No cluster specific commands.
+
 *** Generated
+
+No cluster specific commands.
+
 ** Thermostat [0x0201]
+
 *** Received
+
+**** Setpoint Raise/Lower Command [0x00]
+|Field Name                 |Data Type                  |
+|---------------------------+---------------------------|
+|Mode                       |8-bit enumeration          |
+|Amount                     |Signed 8-bit integer       |
+
 *** Generated
+
+No cluster specific commands.
+
 ** Fan Control [0x0202]
+
 *** Received
+
+No cluster specific commands.
+
 *** Generated
+
+No cluster specific commands.
+
 ** Dehumidification Control [0x0203]
+
 *** Received
+
+No cluster specific commands.
+
 *** Generated
+
+No cluster specific commands.
+
 ** Thermostat User Interface Configuration [0x0204]
+
 *** Received
+
+No cluster specific commands.
+
 *** Generated
+
+No cluster specific commands.
 
 * Lighting
 
