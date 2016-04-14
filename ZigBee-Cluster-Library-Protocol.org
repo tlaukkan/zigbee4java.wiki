@@ -735,7 +735,7 @@ No cluster specific commands.
 |Move mode                  |8-bit enumeration          |
 |Rate                       |Unsigned 8-bit integer     |
 
-**** Step Saturation [0x05]
+**** Step Saturation Command [0x05]
 |Field Name                 |Data Type                  |
 |---------------------------+---------------------------|
 |Step mode                  |8-bit enumeration          |
@@ -745,22 +745,35 @@ No cluster specific commands.
 **** Move to Hue and Saturation [0x06]
 |Field Name                 |Data Type                  |
 |---------------------------+---------------------------|
+|Hue                        |Unsigned 8-bit integer     |
+|Saturation                 |Unsigned 8-bit integer     |
+|Transition time            |Unsigned 16-bit integer    |
 
 **** Move to Color [0x07]
 |Field Name                 |Data Type                  |
 |---------------------------+---------------------------|
+|ColorX                     |Unsigned 16-bit integer    |
+|ColorY                     |Unsigned 16-bit integer    |
+|Transition time            |Unsigned 16-bit integer    |
 
 **** Move Color [0x08]
 |Field Name                 |Data Type                  |
 |---------------------------+---------------------------|
+|RateX                      |Signed 16-bit integer      |
+|RateY                      |Signed 16-bit integer      |
 
 **** Step Color [0x09]
 |Field Name                 |Data Type                  |
 |---------------------------+---------------------------|
+|StepX                      |Signed 16-bit integer      |
+|StepY                      |Signed 16-bit integer      |
+|Transition time            |Unsigned 16-bit integer    |
 
 **** Move to Color Temperature [0x0a]
 |Field Name                 |Data Type                  |
 |---------------------------+---------------------------|
+|Color Temperature          |Unsigned 16-bit integer    |
+|nsition time               |Unsigned 16-bit integer    |
 
 *** Generated
 
