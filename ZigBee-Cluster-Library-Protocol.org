@@ -773,7 +773,7 @@ No cluster specific commands.
 |Field Name                 |Data Type                  |
 |---------------------------+---------------------------|
 |Color Temperature          |Unsigned 16-bit integer    |
-|nsition time               |Unsigned 16-bit integer    |
+|Transition time               |Unsigned 16-bit integer    |
 
 *** Generated
 
