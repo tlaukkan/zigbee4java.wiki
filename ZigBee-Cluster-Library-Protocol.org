@@ -700,11 +700,81 @@ No cluster specific commands.
 * Lighting
 
 ** Color control [0x0300]
+
 *** Received
+
+**** Move to Hue Command [0x00]
+|Field Name                 |Data Type                  |
+|---------------------------+---------------------------|
+|Hue                        |Unsigned 8-bit integer     |
+|Direction                  |8-bit enumeration          |
+|Transition time            |Unsigned 16-bit integer    |
+
+**** Move Hue Command [0x01]
+|Field Name                 |Data Type                  |
+|---------------------------+---------------------------|
+|Move mode                  |8-bit enumeration          |
+|Rate                       |Unsigned 8-bit integer     |
+
+**** Step Hue Command [0x02]
+|Field Name                 |Data Type                  |
+|---------------------------+---------------------------|
+|Step mode                  |8-bit enumeration          |
+|Step size                  |Unsigned 8-bit integer     |
+|Transition time            |Unsigned 8-bit integer     |
+
+**** Move to Saturation Command [0x03]
+|Field Name                 |Data Type                  |
+|---------------------------+---------------------------|
+|Saturation                 |Unsigned 8-bit integer     |
+|Transition time            |Unsigned 16-bit integer    |
+
+**** Move Saturation Command [0x04]
+|Field Name                 |Data Type                  |
+|---------------------------+---------------------------|
+|Move mode                  |8-bit enumeration          |
+|Rate                       |Unsigned 8-bit integer     |
+
+**** Step Saturation [0x05]
+|Field Name                 |Data Type                  |
+|---------------------------+---------------------------|
+|Step mode                  |8-bit enumeration          |
+|Step size                  |Unsigned 8-bit integer     |
+|Transition time            |Unsigned 8-bit integer     |
+
+**** Move to Hue and Saturation [0x06]
+|Field Name                 |Data Type                  |
+|---------------------------+---------------------------|
+
+**** Move to Color [0x07]
+|Field Name                 |Data Type                  |
+|---------------------------+---------------------------|
+
+**** Move Color [0x08]
+|Field Name                 |Data Type                  |
+|---------------------------+---------------------------|
+
+**** Step Color [0x09]
+|Field Name                 |Data Type                  |
+|---------------------------+---------------------------|
+
+**** Move to Color Temperature [0x0a]
+|Field Name                 |Data Type                  |
+|---------------------------+---------------------------|
+
 *** Generated
+
+No cluster specific commands.
+
 ** Ballast Configuration [0x0301]
+
 *** Received
+
+No cluster specific commands.
+
 *** Generated
+
+No cluster specific commands.
 
 * Measurement and Sensing
 
