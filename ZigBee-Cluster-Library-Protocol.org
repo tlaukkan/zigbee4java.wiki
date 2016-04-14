@@ -792,26 +792,74 @@ No cluster specific commands.
 * Measurement and Sensing
 
 ** Illuminance measurement [0x0400]
+
 *** Received
+
+No cluster specific commands.
+
 *** Generated
+
+No cluster specific commands.
+
 ** Illuminance level sensing [0x0401]
+
 *** Received
+
+No cluster specific commands.
+
 *** Generated
+
+No cluster specific commands.
+
 ** Temperature measurement [0x0402]
+
 *** Received
+
+No cluster specific commands.
+
 *** Generated
+
+No cluster specific commands.
+
 ** Pressure measurement [0x0403]
+
 *** Received
+
+No cluster specific commands.
+
 *** Generated
+
+No cluster specific commands.
+
 ** Flow measurement [0x0404]
+
 *** Received
+
+No cluster specific commands.
+
 *** Generated
+
+No cluster specific commands.
+
 ** Relative humidity measurement [0x0405]
+
 *** Received
+
+No cluster specific commands.
+
 *** Generated
+
+No cluster specific commands.
+
 ** Occupancy sensing [0x0406]
+
 *** Received
+
+No cluster specific commands.
+
 *** Generated
+
+No cluster specific commands.
 
 * Security and Safety
 
