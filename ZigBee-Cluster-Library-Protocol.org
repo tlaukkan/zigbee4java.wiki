@@ -5,6 +5,7 @@ Home Automation ZigBee cluster library protocol description is used to code gene
 * General
 
 ** Basic [0x0000]
+
 *** Received
 
 **** Reset to Factory Defaults [0x00]
@@ -13,15 +14,30 @@ Home Automation ZigBee cluster library protocol description is used to code gene
 
 *** Generated
 
+No cluster specific commands.
+
 ** Power configuration [0x0001]
+
 *** Received
+
+No cluster specific commands.
+
 *** Generated
+
+No cluster specific commands.
 
 ** Device Temperature Configuration [0x0002]
+
 *** Received
+
+No cluster specific commands.
+
 *** Generated
 
+No cluster specific commands.
+
 ** Identify [0x0003]
+
 *** Received
 
 **** Identify [0x00]
@@ -41,6 +57,7 @@ Home Automation ZigBee cluster library protocol description is used to code gene
 |Identify Time              |Unsigned 16-bit integer    |
 
 ** Groups [0x0004]
+
 *** Received
 
 **** Add Group Command [0x00]
@@ -104,6 +121,7 @@ Home Automation ZigBee cluster library protocol description is used to code gene
 |Group ID                   |Unsigned 16-bit integer    |
 
 ** Scenes [0x0005]
+
 *** Received
 
 **** Add Scene Command [0x00]
@@ -214,11 +232,17 @@ Home Automation ZigBee cluster library protocol description is used to code gene
 
 *** Generated
 
+No cluster specific commands.
+
 ** On/off Switch Configuration [0x0007]
 
 *** Received
 
+No cluster specific commands.
+
 *** Generated
+
+No cluster specific commands.
 
 ** Level Control [0x0008]
 
@@ -272,6 +296,8 @@ Home Automation ZigBee cluster library protocol description is used to code gene
 
 *** Generated
 
+No cluster specific commands.
+
 ** Alarms [0x0009]
 
 *** Received
@@ -313,6 +339,8 @@ Home Automation ZigBee cluster library protocol description is used to code gene
 ** Time [0x000a]
 
 *** Received
+
+No cluster specific commands.
 
 *** Generated
 
@@ -440,32 +468,92 @@ Home Automation ZigBee cluster library protocol description is used to code gene
 |Requesting Address         |IEEE address               |
 
 ** Analog Input (Basic) [0x000c]
+
 *** Received
+
+No cluster specific commands.
+
 *** Generated
+
+No cluster specific commands.
+
 ** Analog Output (Basic) [0x000d]
+
 *** Received
+
+No cluster specific commands.
+
 *** Generated
+
+No cluster specific commands.
+
 ** Analog Value (Basic) [0x000e]
+
 *** Received
+
+No cluster specific commands.
+
 *** Generated
+
+No cluster specific commands.
+
 ** Binary Input (Basic) [0x000f]
+
 *** Received
+
+No cluster specific commands.
+
 *** Generated
+
+No cluster specific commands.
+
 ** Binary Output (Basic) [0x0010]
+
 *** Received
+
+No cluster specific commands.
+
 *** Generated
+
+No cluster specific commands.
+
 ** Binary Value (Basic) [0x0011]
+
 *** Received
+
+No cluster specific commands.
+
 *** Generated
+
 ** Multistate Input (Basic) [0x0012]
+
 *** Received
+
+No cluster specific commands.
+
 *** Generated
+
+No cluster specific commands.
+
 ** Multistate Output (Basic) [0x0013]
+
 *** Received
+
+No cluster specific commands.
+
 *** Generated
+
+No cluster specific commands.
+
 ** Multistate Value (Basic) [0x0014]
+
 *** Received
+
+No cluster specific commands.
+
 *** Generated
+
+No cluster specific commands.
 
 ** Commissioning [0x0015]
 
@@ -523,7 +611,11 @@ Home Automation ZigBee cluster library protocol description is used to code gene
 
 *** Received
 
+No cluster specific commands.
+
 *** Generated
+
+No cluster specific commands.
 
 ** Door Lock [0x0101]
 
