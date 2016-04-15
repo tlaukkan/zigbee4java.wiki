@@ -460,7 +460,7 @@ No cluster specific commands.
 |---------------------------+---------------------------|
 |Reporting Address          |IEEE address               |
 |Number of Neighbors        |Unsigned 8-bit integer     |
-|Neighbors Information      |N X Neighbors Information  |
+|Neighbors Information      |N X Neighbors information  |
 
 **** Request Own Location Command [0x07]
 |Field Name                 |Data Type                  |
