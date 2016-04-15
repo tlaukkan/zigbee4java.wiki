@@ -374,7 +374,7 @@ No cluster specific commands.
 **** Get Location Data Command [0x03]
 |Field Name                 |Data Type                  |
 |---------------------------+---------------------------|
-|Bitmap                     |8-bit bitmap               |
+|Header                     |8-bit bitmap               |
 |Number Responses           |Unsigned 8-bit integer     |
 |Target Address             |IEEE address               |
 
@@ -958,7 +958,20 @@ No cluster specific commands.
 |IEEE address               |IEEE address               |
 
 ** IAS WD [0x0502]
+
 *** Received
+
+**** Start Warning Command [0x00]
+|Field Name                 |Data Type                  |
+|---------------------------+---------------------------|
+|Header                     |8-bit data                 |
+|Warning duration           |Unsigned 16-bit integer    |
+
+**** Squawk Command [0x02]
+|Field Name                 |Data Type                  |
+|---------------------------+---------------------------|
+|Header                     |8-bit data                 |
+
 *** Generated
 
 * Protocol Interfaces
