@@ -888,8 +888,75 @@ No cluster specific commands.
 |Manufacturer Code          |Unsigned 16-bit integer    |
 
 ** IAS ACE [0x0501]
+
 *** Received
+
+**** Arm Command [0x00]
+|Field Name                 |Data Type                  |
+|---------------------------+---------------------------|
+|Arm Mode                   |8-bit enumeration          |
+
+**** Bypass Command [0x01]
+|Field Name                 |Data Type                  |
+|---------------------------+---------------------------|
+|Number of Zones            |Unsigned 8-bit integer     |
+|Zone IDs                   |N X Unsigned 8-bit integer |
+
+**** Emergency Command [0x02]
+|Field Name                 |Data Type                  |
+|---------------------------+---------------------------|
+
+**** Fire Command [0x03]
+|Field Name                 |Data Type                  |
+|---------------------------+---------------------------|
+
+**** Panic Command [0x04]
+|Field Name                 |Data Type                  |
+|---------------------------+---------------------------|
+
+**** Get Zone ID Map Command [0x05]
+|Field Name                 |Data Type                  |
+|---------------------------+---------------------------|
+
+**** Get Zone Information Command [0x06]
+|Field Name                 |Data Type                  |
+|---------------------------+---------------------------|
+|Zone ID                    |Unsigned 8-bit integer     |
+
 *** Generated
+
+**** Arm Response [0x00]
+|Field Name                 |Data Type                  |
+|---------------------------+---------------------------|
+|Arm Notification           |8-bit enumeration          |
+
+**** Get Zone ID Map Response [0x01]
+|Field Name                 |Data Type                  |
+|---------------------------+---------------------------|
+|Zone ID Map section 0      |16-bit bitmap              |
+|Zone ID Map section 1      |16-bit bitmap              |
+|Zone ID Map section 2      |16-bit bitmap              |
+|Zone ID Map section 3      |16-bit bitmap              |
+|Zone ID Map section 4      |16-bit bitmap              |
+|Zone ID Map section 5      |16-bit bitmap              |
+|Zone ID Map section 6      |16-bit bitmap              |
+|Zone ID Map section 7      |16-bit bitmap              |
+|Zone ID Map section 8      |16-bit bitmap              |
+|Zone ID Map section 9      |16-bit bitmap              |
+|Zone ID Map section 10     |16-bit bitmap              |
+|Zone ID Map section 11     |16-bit bitmap              |
+|Zone ID Map section 12     |16-bit bitmap              |
+|Zone ID Map section 13     |16-bit bitmap              |
+|Zone ID Map section 14     |16-bit bitmap              |
+|Zone ID Map section 15     |16-bit bitmap              |
+
+**** Get Zone Information Response [0x02]
+|Field Name                 |Data Type                  |
+|---------------------------+---------------------------|
+|Zone ID                    |Unsigned 8-bit integer     |
+|Zone Type                  |16-bit enumeration         |
+|IEEE address               |IEEE address               |
+
 ** IAS WD [0x0502]
 *** Received
 *** Generated
