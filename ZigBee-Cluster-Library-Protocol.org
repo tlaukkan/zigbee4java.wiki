@@ -8,7 +8,7 @@ Home Automation ZigBee cluster library protocol description is used to code gene
 
 *** Received
 
-**** Reset to Factory Defaults [0x00]
+**** Reset to Factory Defaults Command [0x00]
 |Field Name                 |Data Type                  |
 |---------------------------+---------------------------|
 
@@ -40,18 +40,18 @@ No cluster specific commands.
 
 *** Received
 
-**** Identify [0x00]
+**** Identify Command [0x00]
 |Field Name                 |Data Type                  |
 |---------------------------+---------------------------|
 |Identify Time              |Unsigned 16-bit integer    |
 
-**** Identify Query [0x01]
+**** Identify Query Command [0x01]
 |Field Name                 |Data Type                  |
 |---------------------------+---------------------------|
 
 *** Generated
 
-**** Identify Query Response [0x00]
+**** Identify Query Response Command [0x00]
 |Field Name                 |Data Type                  |
 |---------------------------+---------------------------|
 |Identify Time              |Unsigned 16-bit integer    |
@@ -94,7 +94,7 @@ No cluster specific commands.
 
 *** Generated
 
-**** Add group response Command [0x00]
+**** Add Group Response Command [0x00]
 |Field Name                 |Data Type                  |
 |---------------------------+---------------------------|
 |Status                     |8-bit enumeration          |
@@ -218,15 +218,15 @@ No cluster specific commands.
 ** On/off [0x0006]
 *** Received
 
-**** Off [0x00]
+**** Off Command [0x00]
 |Field Name                 |Data Type                  |
 |---------------------------+---------------------------|
 
-**** On [0x01]
+**** On Command [0x01]
 |Field Name                 |Data Type                  |
 |---------------------------+---------------------------|
 
-**** Toggle [0x02]
+**** Toggle Command [0x02]
 |Field Name                 |Data Type                  |
 |---------------------------+---------------------------|
 
@@ -586,22 +586,22 @@ No cluster specific commands.
 
 *** Generated
 
-**** Restart Device Response Response [0x00]
+**** Restart Device Response Response Command [0x00]
 |Field Name                 |Data Type                  |
 |---------------------------+---------------------------|
 |Status                     |8-bit enumeration          |
 
-**** Save Startup Parameters Response [0x01]
+**** Save Startup Parameters Response Command [0x01]
 |Field Name                 |Data Type                  |
 |---------------------------+---------------------------|
 |Status                     |8-bit enumeration          |
 
-**** Restore Startup Parameters Response [0x02]
+**** Restore Startup Parameters Response Command [0x02]
 |Field Name                 |Data Type                  |
 |---------------------------+---------------------------|
 |Status                     |8-bit enumeration          |
 
-**** Reset Startup Parameters Response [0x03]
+**** Reset Startup Parameters Response Command [0x03]
 |Field Name                 |Data Type                  |
 |---------------------------+---------------------------|
 |Status                     |8-bit enumeration          |
@@ -621,11 +621,11 @@ No cluster specific commands.
 
 *** Received
 
-**** Lock Door [0x00]
+**** Lock Door Command [0x00]
 |Field Name                 |Data Type                  |
 |---------------------------+---------------------------|
 
-**** Unlock Door [0x01]
+**** Unlock Door Command [0x01]
 |Field Name                 |Data Type                  |
 |---------------------------+---------------------------|
 
@@ -742,34 +742,34 @@ No cluster specific commands.
 |Step size                  |Unsigned 8-bit integer     |
 |Transition time            |Unsigned 8-bit integer     |
 
-**** Move to Hue and Saturation [0x06]
+**** Move to Hue and Saturation Command [0x06]
 |Field Name                 |Data Type                  |
 |---------------------------+---------------------------|
 |Hue                        |Unsigned 8-bit integer     |
 |Saturation                 |Unsigned 8-bit integer     |
 |Transition time            |Unsigned 16-bit integer    |
 
-**** Move to Color [0x07]
+**** Move to Color Command [0x07]
 |Field Name                 |Data Type                  |
 |---------------------------+---------------------------|
 |ColorX                     |Unsigned 16-bit integer    |
 |ColorY                     |Unsigned 16-bit integer    |
 |Transition time            |Unsigned 16-bit integer    |
 
-**** Move Color [0x08]
+**** Move Color Command [0x08]
 |Field Name                 |Data Type                  |
 |---------------------------+---------------------------|
 |RateX                      |Signed 16-bit integer      |
 |RateY                      |Signed 16-bit integer      |
 
-**** Step Color [0x09]
+**** Step Color Command [0x09]
 |Field Name                 |Data Type                  |
 |---------------------------+---------------------------|
 |StepX                      |Signed 16-bit integer      |
 |StepY                      |Signed 16-bit integer      |
 |Transition time            |Unsigned 16-bit integer    |
 
-**** Move to Color Temperature [0x0a]
+**** Move to Color Temperature Command [0x0a]
 |Field Name                 |Data Type                  |
 |---------------------------+---------------------------|
 |Color Temperature          |Unsigned 16-bit integer    |
@@ -867,7 +867,7 @@ No cluster specific commands.
 
 *** Received
 
-**** Zone Enroll Response [0x00]
+**** Zone Enroll Response Command [0x00]
 |Field Name                 |Data Type                  |
 |---------------------------+---------------------------|
 |Enroll response code       |8-bit enumeration          |
@@ -875,7 +875,7 @@ No cluster specific commands.
 
 *** Generated
 
-**** Zone Status Change Notification [0x00]
+**** Zone Status Change Notification Command [0x00]
 |Field Name                 |Data Type                  |
 |---------------------------+---------------------------|
 |Zone Status                |16-bit enumeration         |
@@ -925,12 +925,12 @@ No cluster specific commands.
 
 *** Generated
 
-**** Arm Response [0x00]
+**** Arm Response Command [0x00]
 |Field Name                 |Data Type                  |
 |---------------------------+---------------------------|
 |Arm Notification           |8-bit enumeration          |
 
-**** Get Zone ID Map Response [0x01]
+**** Get Zone ID Map Response Command [0x01]
 |Field Name                 |Data Type                  |
 |---------------------------+---------------------------|
 |Zone ID Map section 0      |16-bit bitmap              |
@@ -950,7 +950,7 @@ No cluster specific commands.
 |Zone ID Map section 14     |16-bit bitmap              |
 |Zone ID Map section 15     |16-bit bitmap              |
 
-**** Get Zone Information Response [0x02]
+**** Get Zone Information Response Command [0x02]
 |Field Name                 |Data Type                  |
 |---------------------------+---------------------------|
 |Zone ID                    |Unsigned 8-bit integer     |
